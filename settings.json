@@ -1,0 +1,16 @@
+{
+  "enableAllProjectMcpServers": true,
+  "hooks": {
+    "PostToolUse": [
+      {
+        "matcher": "All tools",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "afplay /Users/jokubas/Downloads/fairy.wav"
+          }
+        ]
+      }
+    ]
+  }
+}
